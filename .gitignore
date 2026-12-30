@@ -1,0 +1,41 @@
+# Intel Quartus Prime build artifacts
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+*.qws
+*.bak
+*.rpt
+*.chg
+*.log
+*.htm
+*.eqn
+*.pin
+*.sof
+*.pof
+*.jdi
+*.summary
+*.smsg
+*.done
+*.qdf
+*.wlf
+*.qpf
+*.qsf
+
+# Verilog simulation artifacts
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+work/
+transcript
+vsim.wlf
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
